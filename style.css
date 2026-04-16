@@ -1,0 +1,112 @@
+body {
+    background-color: #fdfaf5;
+    color: #444;
+    font-family: sans-serif;
+    margin: 0;
+    text-align: center;
+}
+
+header {
+    background-color: #c5a059;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: white;
+    border-bottom: 2px solid #c5a059;
+    width: 100%;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline-block;
+}
+
+nav ul li a {
+    background-color: transparent;
+    color: #c5a059;
+    padding: 15px 20px;
+    display: block;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #8e6d2d;
+    background-color: #fdfaf5;
+}
+
+main {
+    padding: 20px;
+    text-align: center;
+}
+
+.my-photo {
+    width: 80%;
+    max-width: 500px;
+    border: 8px solid white;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px gray;
+    transition: 0.5s;
+}
+
+.my-photo:hover {
+    border-color: #c5a059;
+    transform: scale(1.05);
+}
+
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+th {
+    background-color: #c5a059;
+    color: white;
+}
+
+footer {
+    background-color: #c5a059;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+@media (max-width: 600px) {
+    nav ul {
+        display: flex;
+        flex-direction: column; 
+        padding: 0;
+    }
+
+    nav ul li {
+        width: 100%;
+        border-bottom: 1px solid #f1f1f1;
+    }
+
+    footer {
+        position: static; 
+        width: 100%;
+    }
+
+    .my-photo {
+        width: 90%;
+        height: auto;
+    }
+}
